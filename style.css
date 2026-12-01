@@ -179,13 +179,18 @@ button {
 
 .cards{
     padding-top: 1rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(autofit,  1fr);
+    gap: 0.5rem;
+    grid-auto-flow: row;
 }
 
 .card {
-    display: flex;
+    display: grid;
     flex-direction: column;
-    height: var(--cardh);
-    width: var(--cardw);
+    /* height: var(--cardh);
+    width: var(--cardw); */
     background-color: white;
     border-left: 0.4rem solid rgb(246, 216, 64) ;
     border-radius: 0.4rem;
